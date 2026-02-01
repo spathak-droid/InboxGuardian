@@ -1,0 +1,5 @@
+{
+  "name": "Inbox Guardian",
+  "description": "A modern Gmail legitimacy checker and safe reply drafter designed for peak security and human-in-the-loop control.",
+  "requestFramePermissions": []
+}
